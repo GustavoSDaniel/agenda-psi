@@ -5,10 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1e4d811b-e50c-4591-bc20-80a6eebfc430" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/agenda-psi-api/src/main/resources/db/migration/V1__psicologa_paciente.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agenda-psi-api/src/main/resources/db/migration/V2__agenda_prontuario_log.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/agenda-psi-api/CLAUDE.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/agenda-psi-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/agenda-psi-api/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/agenda-psi-api/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/agenda-psi-api/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agenda-psi-api/src/test/java/com/gustavosdaniel/agenda_psi/AgendaPsiApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/agenda-psi-api/src/test/java/com/gustavosdaniel/agenda_psi/AgendaPsiApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/gustavosdaniel/agenda_psi/Application.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/db/migration/V1__psicologa_paciente.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/db/migration/V2__agenda_prontuario_log.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/gustavosdaniel/agenda_psi/AgendaPsiApplicationTests.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,60 +40,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000000042" />
-      <entry key="S5" value="1.0000017860203378" />
-      <entry key="S10" value="1.0013559118187647" />
-      <entry key="S30" value="1.152102944087563" />
-      <entry key="S60" value="1.6208293224428465" />
-      <entry key="M2" value="2.3358031957661147" />
-      <entry key="M5" value="3.159764286887807" />
-      <entry key="M10" value="3.5433867218174653" />
-      <entry key="M15" value="3.686816734571722" />
-      <entry key="M30" value="3.838841865578867" />
-      <entry key="H1" value="3.918244362436966" />
-      <entry key="H2" value="3.958823550293995" />
-      <entry key="H4" value="3.979336548679939" />
-      <entry key="D1" value="3.9965455946918147" />
-      <entry key="W1" value="3.999506255827375" />
+      <entry key="MS500" value="1.0000000000001472" />
+      <entry key="S2" value="1.0010271966273143" />
+      <entry key="S5" value="1.096556100458795" />
+      <entry key="S10" value="1.4396526686563909" />
+      <entry key="S30" value="2.297898656437799" />
+      <entry key="S60" value="3.034179119127692" />
+      <entry key="M2" value="3.938048233562711" />
+      <entry key="M5" value="4.953468391990027" />
+      <entry key="M10" value="5.429234732745103" />
+      <entry key="M15" value="5.607966941086646" />
+      <entry key="M30" value="5.797958470842324" />
+      <entry key="H1" value="5.897421370632701" />
+      <entry key="H2" value="5.94831456733392" />
+      <entry key="H4" value="5.974057409865458" />
+      <entry key="D1" value="5.995662291349643" />
+      <entry key="W1" value="5.999379984912607" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.3878786147158548E-99" />
-      <entry key="S2" value="1.9301358218764574E-25" />
-      <entry key="S5" value="1.3008737444117702E-10" />
-      <entry key="S10" value="1.140558523010446E-5" />
-      <entry key="S30" value="0.02250984604799034" />
-      <entry key="S60" value="0.1500328165702102" />
-      <entry key="M2" value="0.3873406983137845" />
-      <entry key="M5" value="0.6842853661873434" />
-      <entry key="M10" value="0.8272154291279528" />
-      <entry key="M15" value="0.8812093248566195" />
-      <entry key="M30" value="0.938727502982958" />
-      <entry key="H1" value="0.968879509011806" />
-      <entry key="H2" value="0.9843167726965776" />
-      <entry key="H4" value="0.9921273974125386" />
-      <entry key="D1" value="0.998683574726946" />
-      <entry key="W1" value="0.9998118330596198" />
+      <entry key="MS500" value="6.399125328702423E-113" />
+      <entry key="S2" value="8.94396629676105E-29" />
+      <entry key="S5" value="6.034093863959735E-12" />
+      <entry key="S10" value="2.4564392652699015E-6" />
+      <entry key="S30" value="0.01349279774084272" />
+      <entry key="S60" value="0.11615850266270963" />
+      <entry key="M2" value="0.3408203378067536" />
+      <entry key="M5" value="0.6501449612445425" />
+      <entry key="M10" value="0.8063156709654985" />
+      <entry key="M15" value="0.8663034959896695" />
+      <entry key="M30" value="0.9307542618702692" />
+      <entry key="H1" value="0.9647560634016608" />
+      <entry key="H2" value="0.9822199669125347" />
+      <entry key="H4" value="0.9910701120064789" />
+      <entry key="D1" value="0.9985061172204954" />
+      <entry key="W1" value="0.9997864514140425" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5153388907425463E-5" />
-      <entry key="MS500" value="0.10866807001125271" />
-      <entry key="S2" value="0.5741501577314914" />
-      <entry key="S5" value="0.8009606110327394" />
-      <entry key="S10" value="0.896319994099444" />
-      <entry key="S30" value="1.1327101553713912" />
-      <entry key="S60" value="1.7332482458827398" />
-      <entry key="M2" value="2.6885161903746857" />
-      <entry key="M5" value="3.822152624849107" />
-      <entry key="M10" value="4.357700652386858" />
-      <entry key="M15" value="4.558931714865832" />
-      <entry key="M30" value="4.772759010007664" />
-      <entry key="H1" value="4.884649627665849" />
-      <entry key="H2" value="4.941885510777501" />
-      <entry key="H4" value="4.970832063369494" />
-      <entry key="D1" value="4.995123229245146" />
-      <entry key="W1" value="4.999302939175648" />
+      <entry key="MS100" value="0.8827029962906549" />
+      <entry key="MS500" value="0.9753554615276929" />
+      <entry key="S2" value="0.9945105314168701" />
+      <entry key="S5" value="1.0810452142491398" />
+      <entry key="S10" value="1.4071666051634546" />
+      <entry key="S30" value="2.2779681864353876" />
+      <entry key="S60" value="3.1159292726805554" />
+      <entry key="M2" value="4.245414357329985" />
+      <entry key="M5" value="5.581523920099307" />
+      <entry key="M10" value="6.222316512680716" />
+      <entry key="M15" value="6.4648874298614265" />
+      <entry key="M30" value="6.72372017172219" />
+      <entry key="H1" value="6.859601734379432" />
+      <entry key="H2" value="6.929226287707987" />
+      <entry key="H4" value="6.964468230225068" />
+      <entry key="D1" value="6.994057802856242" />
+      <entry key="W1" value="6.999150617707372" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -93,20 +105,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "develop",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/gustavo/Projetos/agenda-psi/agenda-psi-api",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/agenda-psi-api" />
+      <recent name="$PROJECT_DIR$/doc" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="agenda-psi-api" />

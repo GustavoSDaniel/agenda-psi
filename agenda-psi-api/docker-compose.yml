@@ -1,0 +1,41 @@
+# Infraestrutura local do agenda-psi (Fase 0)
+#
+# Uso:
+#   docker compose up -d      -> sobe PostgreSQL + Keycloak em segundo plano
+#   docker compose ps         -> vê se estão rodando (e o status de saúde)
+#   docker compose down       -> derruba os containers, mas mantém os dados
+#   docker compose down -v    -> derruba E apaga os dados (volume)
+
+services:
+  postgres:
+    image: postgres:19                 # PostgreSQL mais recente (19.x)
+    container_name: agenda-psi-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-agenda_psi}      # nome do banco do app
+      POSTGRES_USER: ${POSTGRES_USER:-agenda}      # usuário
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-agenda}  # senha (só dev)
+    ports:
+      - "${DB_PORT:-7071}:5432"         # porta 7071 na sua máquina -> 5432 dentro do container
+    volumes:
+      - postgres_data:/var/lib/postgresql   # PG 18+ exige montar aqui (dados ficam em subdiretório por versão)
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-agenda} -d ${POSTGRES_DB:-agenda_psi}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.4   # Keycloak mais recente
+    container_name: agenda-psi-keycloak
+    restart: unless-stopped
+    command: start-dev                        # modo de desenvolvimento (banco H2 embutido)
+    environment:
+      # Admin do console web. A variável KEYCLOAK_ADMIN foi substituída por esta a partir do Keycloak 26.
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KC_BOOTSTRAP_ADMIN_USERNAME:-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_BOOTSTRAP_ADMIN_PASSWORD:-admin}
+    ports:
+      - "8080:8080"
+
+volumes:
+  postgres_data:
